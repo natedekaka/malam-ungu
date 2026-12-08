@@ -23,6 +23,18 @@ tanpa silau.
   mark lilac `#f0e6ff`, dan detail netral yang menyatu dengan latar — bukan
   warna pinjaman dari tema lain.
 - **Empat wallpaper**, semuanya lanskap minimal 1920x1080.
+- **Intro dan loop animasi**: tiap wallpaper punya intro 5 detik yang menyala
+  saat login atau ganti tema, lalu loop 16 detik yang bergerak halus dan
+  kembali ke bingkai awal tanpa lompatan. Semua 2560x1440, 24 fps, H.264.
+
+## Animasi
+
+- Intro diputar sekali saat login, saat tema dipilih, atau saat wallpaper
+  berganti lewat `omarchy theme bg next`.
+- Setelah intro selesai, loop berjalan terus; Omarchy menjeda loop saat di
+  baterai, layar penuh, atau saat animasi dimatikan.
+- `omarchy theme bg intro toggle` menyalakan atau mematikan intro.
+  Pengaturan Appearance > Animations mematikan intro dan loop sekaligus.
 
 ## Pasang
 
