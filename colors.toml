@@ -1,0 +1,53 @@
+# Malam Ungu: night in violet — deep plum sky, lavender text and an amethyst glow.
+mode = "dark"
+
+accent = "#b388ff"
+selection = "#33264d"
+muted = "#7a6b96"
+
+splash_accent = "#b388ff"
+splash_foreground = "#f0e8fb"
+
+background = "#151020"
+dark_background = "#0f0b18"
+darker_background = "#090611"
+lighter_background = "#241a38"
+
+foreground = "#e8e0f5"
+dark_foreground = "#8f83a8"
+light_foreground = "#d6cce8"
+bright_foreground = "#f5effd"
+
+red = "#f28aa8"
+yellow = "#f2d07a"
+orange = "#f0a071"
+green = "#9cdba6"
+cyan = "#86d4e6"
+blue = "#8fb0ff"
+magenta = "#dd9df0"
+brown = "#a98a78"
+
+bright_red = "#ff9db8"
+bright_yellow = "#ffe08f"
+bright_green = "#b6f0bf"
+bright_cyan = "#a3e6f2"
+bright_blue = "#aac6ff"
+bright_magenta = "#eeb6ff"
+
+# Amethyst on the focused window, night glass on the rest.
+hyprland_active_border = "rgba(b388ffff)"
+hyprland_inactive_border = "rgba(33264daa)"
+
+# App icons: amethyst shapes with lavender marks on deep plum, so the dock and
+# launcher carry the theme's violet rather than a borrowed amber.
+icon_main = "#a06bff"
+icon_main_end = "#c9a6ff"
+icon_mark = "#f0e6ff"
+icon_paper = "#f5effd"
+icon_body = "#151020"
+icon_edge = "#7a6b96"
+icon_ink = "#8f83a8"
+icon_shadow = "#090611"
+icon_contrast = "#090611"
+icon_red = "#f28aa8"
+icon_orange = "#f0a071"
