@@ -23,9 +23,10 @@ tanpa silau.
   mark lilac `#f0e6ff`, dan detail netral yang menyatu dengan latar — bukan
   warna pinjaman dari tema lain.
 - **Empat wallpaper**, semuanya lanskap minimal 1920x1080.
-- **Intro animasi**: tiap wallpaper punya intro 5 detik yang menyala saat
+- **Intro animasi**: tiap wallpaper punya intro 6 detik yang menyala saat
   login atau ganti tema, lalu menetap sebagai wallpaper diam. Tidak ada loop
-  yang berjalan terus. Semua 2560x1440, 24 fps, H.264.
+  yang berjalan terus. Semua 2560x1440, 30 fps, H.264, dengan gerak subpiksel
+  dan easing kosinus supaya tidak tersendat.
 
 ## Animasi
 
